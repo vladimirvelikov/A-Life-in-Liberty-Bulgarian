@@ -1,0 +1,9 @@
+# source binaries and unpacked publisher files stay local
+source/
+*.pdf
+!exports/*.pdf
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+exports/tmp/
