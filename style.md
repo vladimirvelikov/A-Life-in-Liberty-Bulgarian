@@ -2,7 +2,7 @@
 
 Starting base for *A Life in Liberty: Liber Amicorum in Honor of Hans-Hermann Hoppe* (Jörg Guido Hülsmann and Stephan Kinsella, eds., Papinian Press, 2024).
 
-Status: rules below were **approved by Vlado (2026-12-24)** for *Rothbard at 100* and are carried over. References to Rothbard-only files are adapted to this book. Book-specific title decisions are in `glossary.md` and await Vlado.
+Status: rules below were **approved by Vlado (2026-12-24)** for *Rothbard at 100* and are carried over. References to Rothbard-only files are adapted to this book. Book-specific title decisions are in `glossary.md` (locked by Vlado, 2026-12-25).
 
 ## 1. Structure: 1:1 with the English
 
