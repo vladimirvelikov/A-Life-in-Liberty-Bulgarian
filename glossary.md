@@ -2,7 +2,7 @@
 
 Starting base for *A Life in Liberty: Liber Amicorum in Honor of Hans-Hermann Hoppe* (Jörg Guido Hülsmann and Stephan Kinsella, eds., Papinian Press, 2024).
 
-Status: locked terms and rules below were **approved by Vlado (2026-12-24)** for *Rothbard at 100* and are carried over unchanged. Counts in the tables are those measured on *Rothbard at 100*, not recounted for this book. Book-specific items at the end await Vlado’s confirmation before translation starts.
+Status: locked terms and rules below were **approved by Vlado (2026-12-24)** for *Rothbard at 100* and are carried over unchanged. Counts in the tables are those measured on *Rothbard at 100*, not recounted for this book. Book-specific items at the end were locked by Vlado on 2026-12-25.
 
 Conventions:
 - Counts are **measured** with `grep -oi` over all `en/*.md` files (case-insensitive, substring match), so they include footnotes and the bibliography.
@@ -115,21 +115,69 @@ Rule: names of people are transliterated in running text. Names inside English b
 
 Rule: quotations are translated from the English text of this book. Where a confirmed Bulgarian edition exists, Vlado may choose to align quoted wording with it; the glossary does not do that automatically.
 
-## 4. Book-specific items for *A Life in Liberty* (awaiting Vlado)
+## 4. Book-specific items for *A Life in Liberty* (locked by Vlado, 2026-12-25)
 
-These are proposals only. Do not treat them as locked.
-
-| English | Proposed Bulgarian | Note |
+| English | Bulgarian | Note |
 |---|---|---|
-| *A Life in Liberty: Liber Amicorum in Honor of Hans-Hermann Hoppe* | *Живот в свобода: Liber amicorum в чест на Ханс-Херман Хопе* | `[CHECK: Vlado to confirm title and whether *Liber amicorum* stays in Latin]` |
-| *liber amicorum* / *liberos amicorum* | *liber amicorum* (Latin kept, italic) | The preface glosses it as “books made by friends for a friend”. Not the same as *festschrift*, which Vlado locked as „юбилеен сборник“. |
-| Part One: *Grato Animo Beneficiique Memores* | keep the Latin, italic | `[CHECK: keep Latin only, or add a Bulgarian gloss]` |
-| Part Two: The Meaning of Hoppe | Смисълът на Хопе | Proposal. |
-| Part Three: Free Trade and Migrations | Свободна търговия и миграции | Proposal. |
-| Part Four: Contending With Democracy | Спор с демокрацията | Proposal. Contents uses “With”; the part divider uses “with”. |
-| Part Five: Freedom and The Law | Свободата и правото | Proposal. Contents capitalizes “The”. |
-| Part Six: Miscellaneous Essays | Разни есета | Proposal. |
-| Nikolay Gertchev | Николай Герчев | Proposed. Bulgarian news pages use „Николай Герчев“; not yet confirmed by Vlado as the same person. |
-| Gülçin Imre Hoppe | Гюлчин Имре Хопе | Already locked above. |
-| Emily Hoppe Dalton | Емили Хопе Далтън | Proposal. |
-| Nick Hoppe | Ник Хопе | Proposal. |
+| *A Life in Liberty: Liber Amicorum in Honor of Hans-Hermann Hoppe* | *Живот в свобода: Liber amicorum в чест на Ханс-Херман Хопе* | Locked. *Liber amicorum* stays in Latin. |
+| *liber amicorum* / *liberos amicorum* | *liber amicorum* / *liberos amicorum* (Latin kept, italic) | The preface glosses it as “books made by friends for a friend”. Not the same as *festschrift*, locked as „юбилеен сборник“. |
+| Part One: *Grato Animo Beneficiique Memores* | *Grato Animo Beneficiique Memores* (Latin kept) | Locked. On `bg/02-part-one.md` add the translator’s footnote `[^1]: Лат.: „С признателно сърце и памет за стореното добро“ — бел. прев.` (approved +1 footnote, so parity there reports one extra footnote). |
+| Part Two: The Meaning of Hoppe | Значението на Хопе | Locked. |
+| Part Three: Free Trade and Migrations | Свободна търговия и движение | Locked by Vlado („движение“, not „миграции“). |
+| Part Four: Contending With Democracy | Справяне с демокрацията | Locked by Vlado. |
+| Part Five: Freedom and The Law | Свободата и правото | Locked. |
+| Part Six: Miscellaneous Essays | Разни есета | Locked. |
+| Ch. 2 *Dedicated* | Всеотдаен | Locked. |
+| Ch. 11 *A Series of Fortunate Events* | Поредица от щастливи събития | Locked. |
+| Ch. 12 *Principled* | Принципен | Locked. |
+| Ch. 14 *The Pope of Libertarianism* | Папата на либертарианството | Locked. |
+| Ch. 23 *Transforming Toward Hoppean Security Production* | Преход към хопеанско производство на сигурност | Locked. |
+| Ch. 33 *Defamation as a Type of Intellectual Property* | Клеветата като вид интелектуална собственост | Locked. |
+| Ch. 37 *Was Milton Friedman a Causal Realist?* | Бил ли е Милтън Фридман каузален реалист? | Locked. |
+| Ch. 38 *“Keep off” is a Good Maxim* | „Стой настрана“ е добра максима | Locked provisionally; to be double-checked against the Ch. 38 text when translating it. |
+| Nikolay Gertchev | Николай Герчев | Locked. Bulgarian economist. |
+| Emily Hoppe Dalton | Емили Хопе Далтън | Locked. |
+| Nick Hoppe | Ник Хопе | Locked. |
+| Gülçin Imre Hoppe | Гюлчин Имре Хопе | Locked. |
+
+### Other chapter titles used in `bg/00-frontmatter.md` (translator’s renderings, open to Vlado’s edits)
+
+| Ch. | English | Bulgarian |
+|---|---|---|
+| 1 | Life With a Freedom Fighter | Живот с борец за свобода |
+| 3 | A Father | Баща |
+| 4 | In Honor of Hans Hoppe | В чест на Ханс Хопе |
+| 5 | A Beacon of Light | Фар в мрака |
+| 6 | Two Weddings and a Foundation | Две сватби и едно основаване |
+| 7 | The Triumph of Hans-Hermann Hoppe | Триумфът на Ханс-Херман Хопе |
+| 8 | A Warrior Spirit | Войнски дух |
+| 9 | 2006 Was a Good Year | 2006 беше добра година |
+| 10 | A Heartfelt Tribute to My Good Friend Hans | Сърдечна почит към моя добър приятел Ханс |
+| 13 | My Dinner With Professor Hoppe | Вечерята ми с професор Хопе |
+| 15 | Hans Hoppe is No Revolutionary | Ханс Хопе не е революционер |
+| 16 | Hoppe Turned Me into an “Extreme Apriorist” | Хопе ме превърна в „краен априорист“ |
+| 17 | The Humble Hero of Truth | Скромният герой на истината |
+| 18 | An Austrian Perspective on Hans-Hermann Hoppe and the Property and Freedom Society | Австрийски поглед към Ханс-Херман Хопе и Обществото за собственост и свобода |
+| 19 | Hoppe and the Current Stage of Austro-libertarianism in Brazil | Хопе и сегашният етап на австро-либертарианството в Бразилия |
+| 20 | From the Foundations to the Overlooked Problems of Today | От основите до пренебрегнатите проблеми на днешния ден |
+| 21 | On Argumentation Ethics, Human Nature, and Law | За етиката на аргументацията, човешката природа и правото |
+| 22 | An Intellectual Provocateur | Интелектуален провокатор |
+| 24 | A Note on Hoppe’s “Open Borders” Critics | Бележка за критиците на Хопе по въпроса за „отворените граници“ |
+| 25 | Immigration and the Subsistence Fund | Имиграцията и фондът за издръжка |
+| 26 | Hoppe on Time Preference and Democracy | Хопе за времевото предпочитание и демокрацията |
+| 27 | Democracy and Philanthropy | Демокрацията и благотворителността |
+| 28 | Should Political Parties be Abolished? | Трябва ли да бъдат премахнати политическите партии? |
+| 29 | Hoppe on Democracy and Prosperity | Хопе за демокрацията и благоденствието |
+| 30 | Law, Argumentation Ethics, Hoppe and Me | Правото, етиката на аргументацията, Хопе и аз |
+| 31 | Crime, Governments, and Psychopathology from a Praxeological Perspective | Престъпността, правителствата и психопатологията от праксеологична гледна точка |
+| 32 | The Ethics of Physics | Етиката на физиката |
+| 34 | Medieval Christendom and Libertarianism | Средновековният християнски свят и либертарианството |
+| 35 | The Use of Private Property in a State Culture | Използването на частната собственост в една етатистка култура |
+| 36 | One Thousand Liechtensteins | Хиляда Лихтенщайна |
+| 39 | A Hoppean Alternative to Hayek’s “Spontaneous Order” | Хопеанска алтернатива на „спонтанния ред“ на Хайек |
+| 40 | The Economics of Metaphysics | Икономиксът на метафизиката |
+| 41 | Some of My Favorite Hoppe Quotes | Някои от любимите ми цитати от Хопе |
+
+### Other contributor names (translator’s renderings)
+
+Deanna L. Forbush → Дийна Л. Форбъш; Jeffrey M. Herbener → Джефри М. Хербенер; Robert Grözinger → Роберт Грьоцингер; Olivier Richard → Оливие Ришар; Caner (Jay) Baykal → Джанер (Джей) Байкал; Gregory Morin → Грегъри Морин; Mark Thornton → Марк Торнтън; Oscar Grau → Оскар Грау; Carlos A. Gebauer → Карлос А. Гебауер; Tim Haffner → Тим Хафнер; Hardy Bouillon → Харди Буйон; Antony P. Mueller → Антъни П. Мюлер; Peter Wong → Питър Уонг; Frank van Dun → Франк ван Дюн; Philipp Bagus → Филип Багус; Andreas Tögel → Андреас Тьогел; Karl-Friedrich Israel → Карл-Фридрих Израел; Robert Nef → Роберт Неф; Matteo Salonia → Матео Салония.
